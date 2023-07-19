@@ -1,6 +1,7 @@
 Welcome to the Tutor LMS wiki!
 
 LTI is mentioned in the H5P.org discussion forums as a way to integrate https://h5p.com/ into LMSs:
+- https://h5p.org/node/284491 (Alternative way to add H5P content to Canvas) - Using iframes - technical article!
 - https://h5p.org/documentation/for-authors/h5p-for-canvas
   - https://help.h5p.com/hc/en-us/articles/7507920890653-Setting-up-H5P-com-in-Canvas-LTI-1-1-
 - https://h5p.org/documentation/for-authors/h5p-for-blackboard
