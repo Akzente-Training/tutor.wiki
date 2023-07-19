@@ -2,6 +2,15 @@ Welcome to the Tutor LMS wiki!
 
 LTI is mentioned in the H5P.org discussion forums as a way to integrate H5P into LMSs.
 
+An old plugin can be downloaded from Sourceforge:
+https://site.imsglobal.org/certifications/universitat-oberta-de-catalunya/lti-plugin-for-wordpress
+
+Links:
+- https://www.spvsoftwareproducts.com/php/wordpress-lti/
+- https://github.com/celtic-project/wordpress-lti
+- https://github.com/OSCELOT/wordpress-lti
+
+
 H5P integration could be done using LTI as a standard for embedding external tools into an LMS:
 
 * https://docs.pedagoo.com/knowledgebase/lti-integration-wordpress/
