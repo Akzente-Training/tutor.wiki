@@ -12,13 +12,16 @@ Links:
   - [LTI Advantage Conformance Certification Guide](https://www.imsglobal.org/spec/lti/v1p3/cert/)
     - [LTI Advantage Certification FAQ](https://www.imsglobal.org/lti-advantage-adoption)
 - https://www.spvsoftwareproducts.com/php/wordpress-lti/
-- https://github.com/celtic-project/wordpress-lti
-  - https://github.com/celtic-project/wordpress-lti/wiki
-    - https://github.com/celtic-project/wordpress-lti/wiki/Installation
-  - https://github.com/celtic-project/wordpress-lti-platform/wiki
-    - https://github.com/celtic-project/wordpress-lti-platform/wiki/Administration
-    - https://github.com/celtic-project/wordpress-lti-platform/wiki/Usage
-      - ![https://github.com/celtic-project/wordpress-lti-platform/wiki/images/link1.png](https://github.com/celtic-project/wordpress-lti-platform/wiki/images/link1.png)
+- http://www.celtic-project.org/
+  - https://wordpress.org/plugins/lti-platform/
+    > The LTI specifications from [1EdTech](https://www.imsglobal.org/activity/learning-tools-interoperability) provide a seamless and secure mechanism for making connections between a platform (such as an VLE/LMS) and a tool (such as a textbook on a publisher’s site or a quiz engine). This plugin enables WordPress to act as an LTI Platform and allow links to LTI tools to be embedded into pages within a site. (A [companion plugin](http://www.spvsoftwareproducts.com/php/wordpress-lti/) is also available which enables WordPress to act as an LTI tool.)
+  - https://github.com/celtic-project/wordpress-lti
+    - https://github.com/celtic-project/wordpress-lti/wiki
+      - https://github.com/celtic-project/wordpress-lti/wiki/Installation
+    - https://github.com/celtic-project/wordpress-lti-platform/wiki
+      - https://github.com/celtic-project/wordpress-lti-platform/wiki/Administration
+      - https://github.com/celtic-project/wordpress-lti-platform/wiki/Usage
+        - ![https://github.com/celtic-project/wordpress-lti-platform/wiki/images/link1.png](https://github.com/celtic-project/wordpress-lti-platform/wiki/images/link1.png)
 - https://github.com/OSCELOT/wordpress-lti
 
 
