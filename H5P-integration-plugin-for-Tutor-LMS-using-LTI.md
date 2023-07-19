@@ -6,8 +6,19 @@ An old plugin can be downloaded from Sourceforge:
 https://site.imsglobal.org/certifications/universitat-oberta-de-catalunya/lti-plugin-for-wordpress
 
 Links:
+- https://www.imsglobal.org/activity/learning-tools-interoperability (has a nice SVG image, shown below)
+  - [LTI Advantage Implementation Guide](https://www.imsglobal.org/spec/lti/v1p3/impl/)
+  - [LTI Migration Guide](https://www.imsglobal.org/spec/lti/v1p3/migr)
+  - [LTI Advantage Conformance Certification Guide](https://www.imsglobal.org/spec/lti/v1p3/cert/)
+    - [LTI Advantage Certification FAQ](https://www.imsglobal.org/lti-advantage-adoption)
 - https://www.spvsoftwareproducts.com/php/wordpress-lti/
 - https://github.com/celtic-project/wordpress-lti
+  - https://github.com/celtic-project/wordpress-lti/wiki
+    - https://github.com/celtic-project/wordpress-lti/wiki/Installation
+  - https://github.com/celtic-project/wordpress-lti-platform/wiki
+    - https://github.com/celtic-project/wordpress-lti-platform/wiki/Administration
+    - https://github.com/celtic-project/wordpress-lti-platform/wiki/Usage
+      - ![https://github.com/celtic-project/wordpress-lti-platform/wiki/images/link1.png](https://github.com/celtic-project/wordpress-lti-platform/wiki/images/link1.png)
 - https://github.com/OSCELOT/wordpress-lti
 
 
@@ -31,3 +42,5 @@ for this particular H5P content type as being part of this Course/Topic:
   ```py
   [lti-launch consumer_key=Consumer key secret_key=Shared secret display=self action=button launch_url=Launch URL return_url=delivery.pedagoo.com resource_link_id=ID]
    ```
+
+![https://www.imsglobal.org/sites/default/files/LTI%20Advantage%20UPDATED%20Graphic%20Sept%208%202020_0.svg](https://www.imsglobal.org/sites/default/files/LTI%20Advantage%20UPDATED%20Graphic%20Sept%208%202020_0.svg)
