@@ -1,9 +1,23 @@
 Welcome to the Tutor LMS wiki!
 
-LTI is mentioned in the H5P.org discussion forums as a way to integrate H5P into LMSs.
+LTI is mentioned in the H5P.org discussion forums as a way to integrate https://h5p.com/ into LMSs:
+- https://h5p.org/documentation/for-authors/h5p-for-canvas
+  - https://help.h5p.com/hc/en-us/articles/7507920890653-Setting-up-H5P-com-in-Canvas-LTI-1-1-
+- https://h5p.org/documentation/for-authors/h5p-for-blackboard
 
 An old plugin can be downloaded from Sourceforge:
 https://site.imsglobal.org/certifications/universitat-oberta-de-catalunya/lti-plugin-for-wordpress
+
+- http://erlendthune.blogspot.com/2017/05/simple-lti-service-made-with-php-i-used.html
+  > Simple LTI service made with PHP
+  > I used the steps below to create a simple LTI service that embeds a H5P.org interactive video. I based it on 
+  - http://blogs.harvard.edu/acts/2014/07/11/basic-lti-workshop-using-php/2/
+  - https://community.canvaslms.com/groups/canvas-developers/blog/2016/09/13/net-lti-project-part-1
+  - https://www.edu-apps.org/build_xml.html
+  - https://canvas.instructure.com/doc/api/file.editor_button_tools.html
+  - https://h5p.org/interactive-video
+  - In a shell on a PHP web server: 
+    - git clone https://github.com/Harvard-ATG/workshop-lti-basic.git
 
 Links:
 - https://www.imsglobal.org/activity/learning-tools-interoperability (has a nice SVG image, shown below)
