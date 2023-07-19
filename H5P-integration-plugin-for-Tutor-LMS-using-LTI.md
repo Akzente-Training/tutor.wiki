@@ -1,0 +1,24 @@
+Welcome to the Tutor LMS wiki!
+
+LTI is mentioned in the H5P.org discussion forums as a way to integrate H5P into LMSs.
+
+H5P integration could be done using LTI as a standard for embedding external tools into an LMS:
+
+* https://docs.pedagoo.com/knowledgebase/lti-integration-wordpress/
+
+  > LTI is an open standard created and maintained by the IMS Global Learning Consortium. LTI allows Administrators to add a special Web link inside a learning management system (LMS) such as Canvas, Blackboard, or Moodle that launches an external tool. This connection provides contextual information for the external tool including information about the User who selected the link, the course in which the link is posted, the specific exercise the link refers to, the User’s role in the course, and other useful data. LTI links make it easier for Instructors and Learners to use tools outside the learning management system environment and make them feel more “integrated” into the system.
+  >
+  > This document outlines how to set up the LTI integration between Pedagoo and your WordPress.
+  >
+  > How to set up the LTI integration between Pedagoo and your WordPress.
+  >
+  >  Download the following plugin: https://github.com/Saltbox/wordpress-lti-consumer
+  >    Customize the page to your liking and enter the shortcode with the required and extra parameters:
+
+The great idea here is that the shortcode parameters contain the additional information like the course, lesson and so on, so the H5P integration plugin has the needed info for:
+- the plugin to mark a topic as completed
+- the plugin to report quiz status for that Course's topic to enable this WordPress Plugin or Tutor LMS to display the quiz results 
+for this particular H5P content type as being part of this Course/Topic:
+  ```py
+  [lti-launch consumer_key=Consumer key secret_key=Shared secret display=self action=button launch_url=Launch URL return_url=delivery.pedagoo.com resource_link_id=ID]
+   ```
